@@ -1,6 +1,6 @@
-# Machine learning and deep learning
+# Machine learning
 
-| Provider | Resource | Level | Duration | Credential | Type |
+| Provider | Course or resource | Level | Duration | Credential | Type |
 |---|---|---|---|---|---|
 | MIT | [Introduction to Deep Learning](https://introtodeeplearning.com/) | Intermediate | Self-paced | None advertised | Course |
 | Stanford | [CS229 Machine Learning](https://cs229.stanford.edu/) | Advanced | Semester materials | None advertised | Course |
@@ -14,6 +14,8 @@
 | Kaggle | [Intro to Deep Learning](https://www.kaggle.com/learn/intro-to-deep-learning) | Intermediate | Self-paced | Check provider | Course |
 | Kaggle | [Computer Vision](https://www.kaggle.com/learn/computer-vision) | Intermediate | Self-paced | Check provider | Course |
 | Hugging Face | [Deep Reinforcement Learning](https://huggingface.co/learn/deep-rl-course/) | Advanced | Self-paced | Check provider | Course |
-| NVIDIA | [Open-source AI training](https://www.nvidia.com/en-us/training/open-source/) | Intermediate | Varies | Check provider | Catalog |
+| NVIDIA | [Fundamentals of Deep Learning](https://github.com/NVDLI/fundamentals-of-deep-learning) | Intermediate | Self-paced | None; compute may cost | Course |
 
-Free learning material is the selection goal. Catalog links require choosing a free offering; some labs, APIs, subscriptions or exams cost extra. Durations and credentials may change. Unconfirmed details are marked check provider. This is a curated shortlist, not a live enrollment audit.
+Free learning materials are the goal; optional credentials, API use, hardware and labs may cost. Account signup may be required. Earlier entries have not all been individually rechecked.
+
+[Additional guides and academies](12-learning-platforms.md)
