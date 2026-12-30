@@ -1,15 +1,10 @@
-# AI for business and marketing
+# AI for business
 
-| Provider | Resource | Level | Duration | Credential | Type |
+| Provider | Course or resource | Level | Duration | Credential | Type |
 |---|---|---|---|---|---|
 | HubSpot | [AI for Marketing](https://academy.hubspot.com/courses/AI-for-Marketers) | Beginner | Check provider | Check provider | Course |
-| Clay | [Clay University](https://university.clay.com/) | All levels | Varies | Check provider | Catalog |
-| OpenAI | [Applied AI Foundations](https://academy.openai.com/) | Beginner | Check provider | Badge; path certificate conditional | Catalog |
-| Microsoft | [AI Learning Hub](https://learn.microsoft.com/en-us/ai/) | All levels | Varies | Learn achievements vary | Catalog |
-| Salesforce | [Artificial Intelligence Fundamentals](https://trailhead.salesforce.com/content/learn/modules/artificial-intelligence-fundamentals) | Beginner | Check provider | Trailhead badge | Module |
-| Google | [Grow with Google AI resources](https://grow.google/ai/) | Beginner | Varies | Some offerings paid; select free resources | Catalog |
-| AWS | [Generative AI training](https://aws.amazon.com/training/learn-about/generative-ai/) | All levels | Varies | Select free digital training | Catalog |
-| DeepLearning.AI | [Short Courses](https://www.deeplearning.ai/short-courses/) | All levels | Varies | Select free access; terms vary | Catalog |
-| IBM | [AI Literacy](https://skillsbuild.org/) | Beginner | 4h | Digital credential; check requirements | Catalog |
+| Anthropic | [AI Fluency for small businesses](https://academy.claude.com/courses/ai-fluency-for-small-businesses) | Beginner | 8 lessons | Check badge terms | Course |
 
-Free learning material is the selection goal. Catalog links require choosing a free offering; some labs, APIs, subscriptions or exams cost extra. Durations and credentials may change. Unconfirmed details are marked check provider. This is a curated shortlist, not a live enrollment audit.
+Free learning materials are the goal; optional credentials, API use, hardware and labs may cost. Account signup may be required. Earlier entries have not all been individually rechecked.
+
+[Additional guides and academies](12-learning-platforms.md)
