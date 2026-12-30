@@ -1,13 +1,10 @@
 # Prompt engineering
 
-| Provider | Resource | Level | Duration | Credential | Type |
+| Provider | Course or resource | Level | Duration | Credential | Type |
 |---|---|---|---|---|---|
-| DAIR.AI | [Prompt Engineering Guide](https://www.promptingguide.ai/) | All levels | Self-paced | None advertised | Guide |
-| Learn Prompting | [Introduction to Prompt Engineering](https://learnprompting.org/docs/introduction) | Beginner | Self-paced | Check provider | Guide |
-| Anthropic | [Prompt Engineering Interactive Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) | Intermediate | Self-paced | None advertised | Tutorial |
-| IBM | [Mastering the Art of Prompt Writing](https://skillsbuild.org/) | Beginner | 1h | Check provider | Catalog |
 | Microsoft | [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) | Beginner | Self-paced | None advertised | Curriculum |
-| Google | [Prompting guides](https://ai.google.dev/gemini-api/docs/prompting-strategies) | Intermediate | Self-paced | None | Guide |
-| OpenAI | [Prompt engineering guide](https://platform.openai.com/docs/guides/prompt-engineering) | Intermediate | Self-paced | None | Guide |
+| NVIDIA | [Building LLM Applications with Prompt Engineering](https://github.com/NVDLI/llm-applications-with-prompt-engineering) | Intermediate | Self-paced | None; compute may cost | Course |
 
-Free learning material is the selection goal. Catalog links require choosing a free offering; some labs, APIs, subscriptions or exams cost extra. Durations and credentials may change. Unconfirmed details are marked check provider. This is a curated shortlist, not a live enrollment audit.
+Free learning materials are the goal; optional credentials, API use, hardware and labs may cost. Account signup may be required. Earlier entries have not all been individually rechecked.
+
+[Additional guides and academies](12-learning-platforms.md)
